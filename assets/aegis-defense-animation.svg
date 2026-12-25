@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 940 370" width="100%" role="img" aria-labelledby="aegisTitle aegisDesc">
   <title id="aegisTitle">AEGIS Active AI Cyber Defense — Live Protection Architecture</title>
-  <desc id="aegisDesc">Objective: Automated AI and cyber attacks (Prompt Injection, APK Malware, Agent Hijack, Zero-Day Brute Force) are intercepted in real time by the AEGIS multi-layer defense gateway, logged to Wazuh and Splunk SIEM, while the protected production system runs peacefully at 99.99% uptime.</desc>
+  <desc id="aegisDesc">Objective: Defense-in-Depth architecture — automated AI and cyber attacks (Prompt Injection, APK Malware, Agent Hijack, Zero-Day Brute Force) are scored, slowed, and actively mitigated at the AEGIS FastAPI gateway, logged to Wazuh and Splunk SIEM, reducing blast radius while keeping production resilient.</desc>
 
   <defs>
     <!-- Background & Panel Gradients -->
@@ -165,9 +165,9 @@
   <text x="288" y="26" fill="#38bdf8" font-size="10.5" font-weight="600" class="mono">REAL-TIME AI &amp; CYBER INTERCEPTION</text>
 
   <!-- Right HUD Pills -->
-  <rect x="650" y="11" width="128" height="22" rx="11" fill="#064e3b" fill-opacity="0.55" stroke="#10b981" stroke-opacity="0.5" stroke-width="1" />
-  <circle cx="663" cy="22" r="3.5" fill="#34d399" class="breathe-green" />
-  <text x="673" y="25.5" fill="#a7f3d0" font-size="9.5" font-weight="600" class="mono">SYSTEM: 99.99% OK</text>
+  <rect x="646" y="11" width="132" height="22" rx="11" fill="#064e3b" fill-opacity="0.55" stroke="#10b981" stroke-opacity="0.5" stroke-width="1" />
+  <circle cx="659" cy="22" r="3.5" fill="#34d399" class="breathe-green" />
+  <text x="669" y="25.5" fill="#a7f3d0" font-size="9.3" font-weight="600" class="mono">POSTURE: HARDENED</text>
 
   <rect x="788" y="11" width="134" height="22" rx="11" fill="#172554" fill-opacity="0.7" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1" />
   <circle cx="801" cy="22" r="3.5" fill="#38bdf8" class="pulse-slow" />
@@ -306,9 +306,9 @@
   <path d="M 386 88 C 358 148, 358 224, 386 284" fill="none" stroke="url(#barrierGrad)" stroke-width="4.5" stroke-linecap="round" filter="url(#glowCyan)" />
   <path d="M 392 98 C 368 152, 368 220, 392 274" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="4 5" />
 
-  <!-- Blocked Badge Near Barrier -->
-  <rect x="298" y="62" width="96" height="19" rx="9.5" fill="#082f49" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1" />
-  <text x="346" y="74.5" text-anchor="middle" fill="#7dd3fc" font-size="8.5" font-weight="700" class="mono">BLOCKED 100%</text>
+  <!-- Mitigation Badge Near Barrier -->
+  <rect x="284" y="62" width="112" height="19" rx="9.5" fill="#082f49" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1" />
+  <text x="340" y="74.5" text-anchor="middle" fill="#7dd3fc" font-size="8.2" font-weight="700" class="mono">DEFENSE-IN-DEPTH</text>
 
   <!-- Rotating Cyber Radar Rings Behind AEGIS Core -->
   <g transform="translate(472, 184)">
@@ -361,8 +361,8 @@
   <use xlink:href="#safePath2" href="#safePath2" fill="none" stroke="url(#safeTrackGrad)" stroke-width="1.5" class="dash-safe" />
   <use xlink:href="#safePath3" href="#safePath3" fill="none" stroke="url(#safeTrackGrad)" stroke-width="1.5" class="dash-safe" />
 
-  <rect x="574" y="114" width="104" height="18" rx="9" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-opacity="0.45" stroke-width="1" />
-  <text x="626" y="126" text-anchor="middle" fill="#6ee7b7" font-size="8" font-weight="700" class="mono">VERIFIED SAFE</text>
+  <rect x="568" y="114" width="116" height="18" rx="9" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-opacity="0.45" stroke-width="1" />
+  <text x="626" y="126" text-anchor="middle" fill="#6ee7b7" font-size="7.8" font-weight="700" class="mono">SCORED &amp; FILTERED</text>
 
   <!-- Smooth Calm Green Verified Pulses -->
   <circle r="3.5" fill="#34d399" filter="url(#glowGreen)">
@@ -399,28 +399,29 @@
   <rect x="710" y="120" width="190" height="28" rx="6" fill="#062c24" stroke="#10b981" stroke-opacity="0.35" stroke-width="1" />
   <circle cx="723" cy="134" r="3" fill="#34d399" class="breathe-green" />
   <text x="733" y="137.5" fill="#d1fae5" font-size="9.5" font-weight="600" class="mono">LLM Agents &amp; APIs</text>
-  <text x="888" y="137.5" text-anchor="end" fill="#34d399" font-size="8.5" font-weight="700" class="mono">SAFE</text>
+  <text x="890" y="137.5" text-anchor="end" fill="#34d399" font-size="8" font-weight="700" class="mono">GUARDED</text>
 
   <!-- Server Blade 2 -->
   <rect x="710" y="156" width="190" height="28" rx="6" fill="#062c24" stroke="#10b981" stroke-opacity="0.35" stroke-width="1" />
   <circle cx="723" cy="170" r="3" fill="#34d399" class="breathe-green" />
   <text x="733" y="173.5" fill="#d1fae5" font-size="9.5" font-weight="600" class="mono">Core Cloud &amp; DB</text>
-  <text x="888" y="173.5" text-anchor="end" fill="#34d399" font-size="8.5" font-weight="700" class="mono">SAFE</text>
+  <text x="890" y="173.5" text-anchor="end" fill="#34d399" font-size="8" font-weight="700" class="mono">GUARDED</text>
 
   <!-- Server Blade 3 -->
   <rect x="710" y="192" width="190" height="28" rx="6" fill="#062c24" stroke="#10b981" stroke-opacity="0.35" stroke-width="1" />
   <circle cx="723" cy="206" r="3" fill="#34d399" class="breathe-green" />
   <text x="733" y="209.5" fill="#d1fae5" font-size="9.5" font-weight="600" class="mono">Endpoints &amp; Users</text>
-  <text x="888" y="209.5" text-anchor="end" fill="#34d399" font-size="8.5" font-weight="700" class="mono">SAFE</text>
+  <text x="890" y="209.5" text-anchor="end" fill="#34d399" font-size="8" font-weight="700" class="mono">MONITORED</text>
 
-  <!-- Peaceful Live Health Waveform -->
+  <!-- Resilient Live Health Waveform -->
   <rect x="710" y="229" width="190" height="39" rx="6" fill="#041c18" stroke="#059669" stroke-opacity="0.4" stroke-width="1" />
-  <text x="720" y="242" fill="#6ee7b7" font-size="8" font-weight="600" class="mono">PEACEFUL OPS • ZERO BREACH</text>
+  <text x="720" y="242" fill="#6ee7b7" font-size="7.8" font-weight="600" class="mono">RESILIENT OPS • MONITORED</text>
+  <path d="M 718 256 L 750 256 L 758 249 L 765 262 L 773 252 L 780 256 L 822 256 L 830 249 L 837 262 L 845 252 L 852 256 L 892 256" fill="none" stroke="#10b981" stroke-opacity="0.25" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M 718 256 L 750 256 L 758 249 L 765 262 L 773 252 L 780 256 L 822 256 L 830 249 L 837 262 L 845 252 L 852 256 L 892 256" fill="none" stroke="#10b981" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" filter="url(#glowGreen)" class="heartbeat-wave" />
 
   <!-- ==================== BOTTOM OBJECTIVE / MISSION BAR ==================== -->
   <rect x="20" y="326" width="900" height="28" rx="8" fill="#0b1325" stroke="#1e293b" stroke-width="1" />
   <rect x="26" y="331" width="76" height="18" rx="5" fill="#0e7490" fill-opacity="0.4" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="0.9" />
   <text x="64" y="343" text-anchor="middle" fill="#67e8f9" font-size="8.5" font-weight="700" class="mono">OBJECTIVE</text>
-  <text x="114" y="343.5" fill="#cbd5e1" font-size="10.2" class="sans">Intercept autonomous AI &amp; cyber attacks at runtime — keeping production systems peacefully online &amp; SIEM-audited.</text>
+  <text x="114" y="343.5" fill="#cbd5e1" font-size="10.1" class="sans">Defense-in-Depth: detect, slow &amp; mitigate AI/cyber attacks at runtime — reducing blast radius with live SIEM audit.</text>
 </svg>

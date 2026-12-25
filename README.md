@@ -25,27 +25,27 @@ Active Project : AEGIS — Multi-Layer AI Cyber Defense Gateway & Red-Team Suite
 ### 🛡️ AEGIS Live Defense Mission & Featured Engineering Work
 
 <p align="center">
-  <a href="#aegis-mission-breakdown" title="AEGIS Objective: Intercept automated AI &amp; cyber attacks (Prompt Injection, APK Malware, Agent/MCP Hijack, Zero-Day Brute Force) at runtime via a multi-layer FastAPI Defense Gateway, stream structured alerts to Wazuh &amp; Splunk SIEM, and keep production AI/Cloud systems peacefully online at 99.99% uptime.">
-    <img src="./assets/aegis-defense-animation.svg" alt="AEGIS Active AI Cyber Defense Simulation — Intercepting Automated AI &amp; Cyber Attacks While Keeping Production Systems Peacefully Online" title="AEGIS Objective: Stop machine-speed AI &amp; cyber attacks at the gateway, log every threat to Wazuh/Splunk SIEM, and keep production systems 100% safe &amp; online." width="100%" />
+  <a href="#aegis-mission-breakdown" title="AEGIS Objective (Defense-in-Depth): Score, slow, and actively mitigate automated AI &amp; cyber attacks (Prompt Injection, APK Malware, Agent/MCP Hijack, Zero-Day Brute Force) at the FastAPI Defense Gateway, stream structured telemetry to Wazuh &amp; Splunk SIEM, and cut blast radius while keeping production resilient.">
+    <img src="./assets/aegis-defense-animation.svg" alt="AEGIS Defense-in-Depth Simulation — Scoring, Mitigating &amp; Auditing Automated AI and Cyber Attacks" title="AEGIS Objective (Defense-in-Depth): Detect, slow, and mitigate machine-speed AI &amp; cyber attacks at runtime, stream alerts to Wazuh/Splunk SIEM, and reduce blast radius." width="100%" />
   </a>
 </p>
 
 <details id="aegis-mission-breakdown">
-  <summary><b>⚡ Hover the simulation above or click here — What This Architecture Proves (My Core Objective)</b></summary>
+  <summary><b>⚡ Hover the simulation above or click here — What This Architecture Proves (Defense-in-Depth Objective)</b></summary>
   <br />
   <table>
     <tr>
       <td width="33%" valign="top">
         <b>1️⃣ Machine-Speed Threats (Left)</b><br /><br />
-        Modern AI &amp; cloud systems face automated attacks: <b>OWASP LLM01 Prompt Injections</b>, <b>APK Malware / Spyware</b>, <b>MCP / Agent Hijacking</b>, and <b>Zero-Day / Brute-Force</b> waves that overwhelm manual SOC teams.
+        Modern AI &amp; cloud systems face automated attacks: <b>OWASP LLM01 Prompt Injections</b>, <b>APK Malware / Spyware</b>, <b>MCP / Agent Hijacking</b>, and <b>Zero-Day / Brute-Force</b> waves that outpace manual L1 triage.
       </td>
       <td width="34%" valign="top">
-        <b>2️⃣ AEGIS Active Shield (Center)</b><br /><br />
-        My <b>FastAPI Defense Gateway</b> runs 5 ML/LLM engines (<b>XGBoost</b>, <b>LightGBM</b>, <b>Keras Autoencoder</b>, <b>Qwen2.5-7B LoRA</b>) + hard allowlists, canary tokens &amp; async tarpit — neutralizing threats in real time and shipping JSON telemetry directly to <b>Wazuh &amp; Splunk SIEM</b>.
+        <b>2️⃣ AEGIS Active Mitigation (Center)</b><br /><br />
+        Built on an <b>Assume-Breach / Defense-in-Depth</b> model: no single layer blocks 100% of attacks. My <b>FastAPI Defense Gateway</b> chains 5 ML/LLM engines (<b>XGBoost</b>, <b>LightGBM</b>, <b>Keras Autoencoder</b>, <b>Qwen2.5-7B LoRA</b>) with hard allowlists, canary tokens &amp; async tarpit — slowing attackers and streaming structured JSON logs straight to <b>Wazuh &amp; Splunk SIEM</b>.
       </td>
       <td width="33%" valign="top">
-        <b>3️⃣ Peaceful Production Ops (Right)</b><br /><br />
-        Verified safe traffic flows cleanly to <b>Enterprise AI Agents, APIs, and Cloud DBs</b> — keeping real businesses online, breach-free, and continuously audited with <b>Promptfoo / Garak</b> red-teaming.
+        <b>3️⃣ Resilient Production Ops (Right)</b><br /><br />
+        Risk-scored &amp; filtered traffic reaches <b>Enterprise AI Agents, APIs, and Cloud DBs</b> under continuous monitoring — minimizing blast radius and validating controls with <b>Promptfoo / Garak</b> red-teaming.
       </td>
     </tr>
   </table>
@@ -99,7 +99,7 @@ Active Project : AEGIS — Multi-Layer AI Cyber Defense Gateway & Red-Team Suite
 ### 📈 Live Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MustafizeUrRehman&theme=tokyo-night&hide_border=true&area=true" alt="Mustafize Ur Rehman GitHub Activity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MustafizeUrRehman&theme=tokyo-night&hide_border=true&area=true" alt="Mustafize Ur Rehman GitHub Activity Graph" width="100%" />
 </p>
 
 ---
