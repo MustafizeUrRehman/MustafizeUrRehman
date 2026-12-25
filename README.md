@@ -1,50 +1,85 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=6D4AFF&height=220&section=header&text=Mustafize%20Ur%20Rehman&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20AI%20Automation%20%7C%20SaaS%20Builder&descAlignY=55&descSize=18" alt="header banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:06b6d4&height=220&section=header&text=Mustafize%20Ur%20Rehman&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Security%20Engineer%20%7C%20SOC%20%26%20Threat%20Detection%20%7C%20AI%20Red%20Teamer&descAlignY=58&descSize=17" alt="Mustafize Ur Rehman Header Banner" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=6D4AFF&center=true&vCenter=true&width=600&lines=Building+full-stack+products%2C+not+just+code;MERN+%2B+Next.js+%2B+Supabase+%2B+Prisma;Wiring+AI+agents+into+real+businesses" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Securing+AI+Systems+%26+Hunting+Threats+%E2%80%94+Not+Just+Code;SIEM+Detection+(Wazuh+%2F+Splunk)+%7C+SPL+%26+KQL+Threat+Hunting;Building+AEGIS%3A+Multi-Layer+AI+Cyber+Defense+%26+Red+Teaming" alt="Animated Typing Sub-Banner" />
 </p>
 
 ---
 
-### 👋 About Me
+### 🛡️ About Me
 
-Full-stack developer and final-year CS student who ships complete, production-ready products — not tutorials. Currently building **EduDesk**, a cloud CRM for consultancy agencies with a built-in **WhatsApp AI agent** (Next.js · Supabase · Prisma · Groq API), alongside real-world shipped work like a MERN real estate platform, a live billing desktop app (C#/.NET), and n8n-powered automation for client businesses. My edge beyond typical full-stack dev: wiring **AI agents and automation directly into production workflows**, not as side experiments.
+Transitioned from shipping production full-stack & AI systems into **AI Security Engineering**, **SOC Threat Detection**, and **Adversarial AI Red Teaming**. I build runtime defense gateways, hunt threats across live SIEM telemetry (**Wazuh**, **Splunk**), and stress-test LLM/agentic systems against **OWASP LLM Top 10** and **MITRE ATLAS** attack vectors.
 
-### 🛠️ Tech Stack
+```bash
+$ whoami --role
+Role           : AI Security Engineer | SOC Analyst | AI Red Teamer
+Focus          : Runtime AI Defense, SIEM Detection Engineering, Adversarial LLM Testing
+Defense Stack  : Wazuh SIEM, Splunk (SPL), Sentinel (KQL), Wireshark, Promptfoo, Garak
+Active Project : AEGIS — Multi-Layer AI Cyber Defense Gateway & Red-Team Suite
+```
 
-**Frontend:** ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+---
 
-**Backend:** ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+### 🚀 Featured Security & AI Engineering Work
 
-**Database:** ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+| Project | Domain | Key Architecture & Capabilities |
+| :--- | :--- | :--- |
+| **AEGIS — AI Cyber Defense System** | AI Security & Active Defense | Multi-engine threat defense combining an **XGBoost** APK malware classifier, **CIC-IoT** spyware/zero-day **Keras Autoencoder**, **Qwen2.5-7B LoRA** adapters for phishing & **CWE-89/CWE-200** code auditing, **FastAPI Defense Gateway**, and automated **Promptfoo** red-teaming. |
+| **Home SOC & SIEM Detection Lab** | SOC & Threat Hunting | Live detection lab running **Wazuh v4.14.1**, **Debian Agent**, **Kali Linux**, and **Splunk Enterprise** (88K+ Windows logs) for **Nmap/Wireshark** recon detection, **EventCode 4625** SPL/KQL threat hunting, and structured incident reporting. |
+| **Production Full-Stack & AI Systems** | AI Agents & Cloud SaaS | Cloud CRM with an integrated **WhatsApp AI Agent** built on **Next.js, Supabase, Prisma, and Groq**, alongside shipped **MERN** applications and automated business workflows. |
 
-**AI & Automation:** ![Groq](https://img.shields.io/badge/Groq_API-F55036?style=flat-square&logo=groq&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+---
 
-**Tools:** ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+### ⚙️ Security & Engineering Tech Stack
 
-### 🌱 Currently Exploring
+**SOC, SIEM & Threat Detection**
+<p>
+  <img src="https://img.shields.io/badge/Wazuh%20SIEM-00A9E0?style=for-the-badge&logo=wazuh&logoColor=white" alt="Wazuh SIEM" />
+  <img src="https://img.shields.io/badge/Splunk%20SPL-000000?style=for-the-badge&logo=splunk&logoColor=65A637" alt="Splunk SPL" />
+  <img src="https://img.shields.io/badge/Sentinel%20KQL-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Sentinel KQL" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian" />
+</p>
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+**AI Security, Red Teaming & ML**
+<p>
+  <img src="https://img.shields.io/badge/OWASP%20LLM%20Top%2010-0f172a?style=for-the-badge&logo=owasp&logoColor=38BDF8" alt="OWASP LLM Top 10" />
+  <img src="https://img.shields.io/badge/MITRE%20ATLAS-312e81?style=for-the-badge&logo=shield&logoColor=white" alt="MITRE ATLAS" />
+  <img src="https://img.shields.io/badge/Promptfoo%20%2F%20Garak-0e7490?style=for-the-badge&logo=target&logoColor=white" alt="Promptfoo / Garak" />
+  <img src="https://img.shields.io/badge/XGBoost%20%2F%20LightGBM-1e3a8a?style=for-the-badge&logo=python&logoColor=38BDF8" alt="XGBoost / LightGBM" />
+  <img src="https://img.shields.io/badge/Keras%20Autoencoder-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras Autoencoder" />
+  <img src="https://img.shields.io/badge/Qwen2.5%20LoRA-4f46e5?style=for-the-badge&logo=huggingface&logoColor=white" alt="Qwen2.5 LoRA" />
+</p>
 
-Scaling EduDesk toward multi-tenant architecture — cloud infra and deployment pipelines are next on the list.
+**Backend, AI Agents & Full-Stack**
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+</p>
 
-### 📫 Connect
+---
 
-[![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/osamabhatti786)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MustafizeUrRehman)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:usamatoufiq62@gmail.com)
+### 📈 Live Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MustafizeUrRehman&theme=tokyo-night&hide_border=true&area=true" alt="Mustafize Ur Rehman GitHub Activity Graph" width="100%" />
+</p>
 
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MustafizeUrRehman&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MustafizeUrRehman&theme=radical&hide_border=true" alt="GitHub Streak" height="165"/>
+  <a href="https://github.com/MustafizeUrRehman"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:usamatoufiq62@gmail.com"><img src="https://img.shields.io/badge/Email-06b6d4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<h3 align="center">💭 "Ideas are cheap. Execution is everything."</h3>
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=6D4AFF&height=120&section=footer" alt="footer wave"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:06b6d4&height=120&section=footer" alt="Footer Wave Banner" width="100%" />
 </p>
