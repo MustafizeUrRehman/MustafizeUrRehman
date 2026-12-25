@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:06b6d4&height=220&section=header&text=Mustafize%20Ur%20Rehman&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Security%20Engineer%20%7C%20SOC%20%26%20Threat%20Detection%20%7C%20AI%20Red%20Teamer&descAlignY=58&descSize=17" alt="Mustafize Ur Rehman Header Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:06b6d4&height=220&section=header&text=Mustafize%20Ur%20Rehman&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Security%20Engineer%20%7C%20SOC%20%2B%20Threat%20Detection%20%7C%20AI%20Red%20Teamer&descAlignY=58&descSize=17" alt="Mustafize Ur Rehman Header Banner" width="100%" />
 </p>
 
 <p align="center">
@@ -22,13 +22,42 @@ Active Project : AEGIS — Multi-Layer AI Cyber Defense Gateway & Red-Team Suite
 
 ---
 
-### 🚀 Featured Security & AI Engineering Work
+### 🛡️ AEGIS Live Defense Mission & Featured Engineering Work
+
+<p align="center">
+  <a href="#aegis-mission-breakdown" title="AEGIS Objective: Intercept automated AI &amp; cyber attacks (Prompt Injection, APK Malware, Agent/MCP Hijack, Zero-Day Brute Force) at runtime via a multi-layer FastAPI Defense Gateway, stream structured alerts to Wazuh &amp; Splunk SIEM, and keep production AI/Cloud systems peacefully online at 99.99% uptime.">
+    <img src="./assets/aegis-defense-animation.svg" alt="AEGIS Active AI Cyber Defense Simulation — Intercepting Automated AI &amp; Cyber Attacks While Keeping Production Systems Peacefully Online" title="AEGIS Objective: Stop machine-speed AI &amp; cyber attacks at the gateway, log every threat to Wazuh/Splunk SIEM, and keep production systems 100% safe &amp; online." width="100%" />
+  </a>
+</p>
+
+<details id="aegis-mission-breakdown">
+  <summary><b>⚡ Hover the simulation above or click here — What This Architecture Proves (My Core Objective)</b></summary>
+  <br />
+  <table>
+    <tr>
+      <td width="33%" valign="top">
+        <b>1️⃣ Machine-Speed Threats (Left)</b><br /><br />
+        Modern AI &amp; cloud systems face automated attacks: <b>OWASP LLM01 Prompt Injections</b>, <b>APK Malware / Spyware</b>, <b>MCP / Agent Hijacking</b>, and <b>Zero-Day / Brute-Force</b> waves that overwhelm manual SOC teams.
+      </td>
+      <td width="34%" valign="top">
+        <b>2️⃣ AEGIS Active Shield (Center)</b><br /><br />
+        My <b>FastAPI Defense Gateway</b> runs 5 ML/LLM engines (<b>XGBoost</b>, <b>LightGBM</b>, <b>Keras Autoencoder</b>, <b>Qwen2.5-7B LoRA</b>) + hard allowlists, canary tokens &amp; async tarpit — neutralizing threats in real time and shipping JSON telemetry directly to <b>Wazuh &amp; Splunk SIEM</b>.
+      </td>
+      <td width="33%" valign="top">
+        <b>3️⃣ Peaceful Production Ops (Right)</b><br /><br />
+        Verified safe traffic flows cleanly to <b>Enterprise AI Agents, APIs, and Cloud DBs</b> — keeping real businesses online, breach-free, and continuously audited with <b>Promptfoo / Garak</b> red-teaming.
+      </td>
+    </tr>
+  </table>
+</details>
+
+<br />
 
 | Project | Domain | Key Architecture & Capabilities |
 | :--- | :--- | :--- |
-| **AEGIS — AI Cyber Defense System** | AI Security & Active Defense | Multi-engine threat defense combining an **XGBoost** APK malware classifier, **CIC-IoT** spyware/zero-day **Keras Autoencoder**, **Qwen2.5-7B LoRA** adapters for phishing & **CWE-89/CWE-200** code auditing, **FastAPI Defense Gateway**, and automated **Promptfoo** red-teaming. |
-| **Home SOC & SIEM Detection Lab** | SOC & Threat Hunting | Live detection lab running **Wazuh v4.14.1**, **Debian Agent**, **Kali Linux**, and **Splunk Enterprise** (88K+ Windows logs) for **Nmap/Wireshark** recon detection, **EventCode 4625** SPL/KQL threat hunting, and structured incident reporting. |
-| **Production Full-Stack & AI Systems** | AI Agents & Cloud SaaS | Cloud CRM with an integrated **WhatsApp AI Agent** built on **Next.js, Supabase, Prisma, and Groq**, alongside shipped **MERN** applications and automated business workflows. |
+| **🛡️ AEGIS — AI Cyber Defense System** | **Flagship • AI Security & Active Defense** | Multi-engine runtime defense combining an **XGBoost** APK malware classifier (LAMDA 2025), **CIC-IoT** spyware/zero-day **Keras Autoencoder**, **Qwen2.5-7B LoRA** adapters for phishing & **CWE-89/CWE-200** code auditing, **FastAPI Defense Gateway** (canary tokens + tarpit), and automated **Promptfoo** before-vs-after red-teaming. |
+| **🔍 Home SOC & SIEM Detection Lab** | **SOC & Threat Hunting** | Live multi-VM detection lab running **Wazuh v4.14.1**, **Debian Agent**, **Kali Linux**, and **Splunk Enterprise** (88K+ Windows logs) for **Nmap/Wireshark** recon detection, **EventCode 4625** SPL/KQL threat hunting, custom rules, and structured incident response reports. |
+| **⚡ Production Full-Stack & AI Systems** | **AI Agents & Cloud SaaS** | Shipped **EduDesk** cloud CRM with an integrated **WhatsApp AI Agent** (**Next.js, Supabase, Prisma, Groq**), alongside **MERN** platforms and **n8n** business automation workflows. |
 
 ---
 

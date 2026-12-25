@@ -1,0 +1,426 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 940 370" width="100%" role="img" aria-labelledby="aegisTitle aegisDesc">
+  <title id="aegisTitle">AEGIS Active AI Cyber Defense — Live Protection Architecture</title>
+  <desc id="aegisDesc">Objective: Automated AI and cyber attacks (Prompt Injection, APK Malware, Agent Hijack, Zero-Day Brute Force) are intercepted in real time by the AEGIS multi-layer defense gateway, logged to Wazuh and Splunk SIEM, while the protected production system runs peacefully at 99.99% uptime.</desc>
+
+  <defs>
+    <!-- Background & Panel Gradients -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14" />
+      <stop offset="50%" stop-color="#0d1526" />
+      <stop offset="100%" stop-color="#08131d" />
+    </linearGradient>
+
+    <linearGradient id="headerBarGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#111827" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#1e1b4b" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#0f293a" stop-opacity="0.95" />
+    </linearGradient>
+
+    <linearGradient id="shieldCoreGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="55%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+
+    <linearGradient id="barrierGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0" />
+      <stop offset="25%" stop-color="#38bdf8" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="1" />
+      <stop offset="75%" stop-color="#38bdf8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="attackTrackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0.18" />
+    </linearGradient>
+
+    <linearGradient id="safeTrackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.7" />
+    </linearGradient>
+
+    <linearGradient id="safePanelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#07221d" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#06171a" stop-opacity="0.95" />
+    </linearGradient>
+
+    <linearGradient id="threatPanelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#230b14" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#140912" stop-opacity="0.92" />
+    </linearGradient>
+
+    <!-- Radial Glows -->
+    <radialGradient id="cyanAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.32" />
+      <stop offset="55%" stop-color="#312e81" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="redAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="greenAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Glow Filters -->
+    <filter id="glowCyan" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glowRed" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glowGreen" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Subtle Cyber Grid Pattern -->
+    <pattern id="cyberGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.45" />
+    </pattern>
+
+    <!-- Attack Paths (Left Threat Cards -> AEGIS Forcefield) -->
+    <path id="atkPath1" d="M 218 102 C 288 102, 318 128, 369 144" />
+    <path id="atkPath2" d="M 218 156 C 290 156, 322 164, 365 172" />
+    <path id="atkPath3" d="M 218 210 C 290 210, 322 202, 365 198" />
+    <path id="atkPath4" d="M 218 264 C 288 264, 318 238, 369 226" />
+
+    <!-- Clean Verified Traffic Paths (AEGIS -> Peaceful Production System) -->
+    <path id="safePath1" d="M 548 168 C 608 168, 636 146, 696 146" />
+    <path id="safePath2" d="M 548 186 C 612 186, 642 186, 696 186" />
+    <path id="safePath3" d="M 548 204 C 608 204, 636 226, 696 226" />
+
+    <!-- Telemetry Path (AEGIS -> Wazuh / Splunk SIEM Pill) -->
+    <path id="siemPath" d="M 472 250 L 472 286" />
+  </defs>
+
+  <style>
+    .mono { font-family: 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .pulse-slow { animation: pulseSlow 3.6s ease-in-out infinite; }
+    .pulse-fast { animation: pulseFast 1.8s ease-in-out infinite; }
+    .breathe-green { animation: breatheGreen 3.2s ease-in-out infinite; }
+    .dash-flow { stroke-dasharray: 6 6; animation: dashMove 1.4s linear infinite; }
+    .dash-safe { stroke-dasharray: 5 7; animation: dashMove 2.2s linear infinite; }
+    .heartbeat-wave { stroke-dasharray: 180; animation: waveSweep 3.4s linear infinite; }
+
+    @keyframes pulseSlow {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+    @keyframes pulseFast {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @keyframes breatheGreen {
+      0%, 100% { opacity: 0.6; }
+      50% { opacity: 1; }
+    }
+    @keyframes dashMove {
+      from { stroke-dashoffset: 24; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes waveSweep {
+      0% { stroke-dashoffset: 180; opacity: 0.7; }
+      50% { opacity: 1; }
+      100% { stroke-dashoffset: 0; opacity: 0.7; }
+    }
+  </style>
+
+  <!-- Main Frame -->
+  <rect x="2" y="2" width="936" height="366" rx="16" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="2" y="2" width="936" height="366" rx="16" fill="url(#cyberGrid)" />
+
+  <!-- Ambient Zone Auras -->
+  <ellipse cx="140" cy="186" rx="135" ry="125" fill="url(#redAura)" />
+  <ellipse cx="472" cy="186" rx="145" ry="125" fill="url(#cyanAura)" />
+  <ellipse cx="798" cy="186" rx="130" ry="120" fill="url(#greenAura)" />
+
+  <!-- Top Telemetry HUD Bar -->
+  <path d="M 18 2 L 922 2 Q 938 2 938 18 L 938 42 L 2 42 L 2 18 Q 2 2 18 2 Z" fill="url(#headerBarGrad)" />
+  <line x1="2" y1="42" x2="938" y2="42" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Live Status Indicator -->
+  <circle cx="24" cy="22" r="5" fill="#22d3ee" filter="url(#glowCyan)" class="pulse-fast" />
+  <text x="38" y="26" fill="#e2e8f0" font-size="11.5" font-weight="700" class="mono" letter-spacing="0.8">AEGIS ACTIVE DEFENSE GATEWAY</text>
+  <text x="275" y="26" fill="#64748b" font-size="11" class="mono">|</text>
+  <text x="288" y="26" fill="#38bdf8" font-size="10.5" font-weight="600" class="mono">REAL-TIME AI &amp; CYBER INTERCEPTION</text>
+
+  <!-- Right HUD Pills -->
+  <rect x="650" y="11" width="128" height="22" rx="11" fill="#064e3b" fill-opacity="0.55" stroke="#10b981" stroke-opacity="0.5" stroke-width="1" />
+  <circle cx="663" cy="22" r="3.5" fill="#34d399" class="breathe-green" />
+  <text x="673" y="25.5" fill="#a7f3d0" font-size="9.5" font-weight="600" class="mono">SYSTEM: 99.99% OK</text>
+
+  <rect x="788" y="11" width="134" height="22" rx="11" fill="#172554" fill-opacity="0.7" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1" />
+  <circle cx="801" cy="22" r="3.5" fill="#38bdf8" class="pulse-slow" />
+  <text x="811" y="25.5" fill="#bae6fd" font-size="9.5" font-weight="600" class="mono">SIEM: WAZUH LIVE</text>
+
+  <!-- ==================== ZONE 1: AUTOMATED AI & CYBER ATTACKS (LEFT) ==================== -->
+  <text x="24" y="68" fill="#fb7185" font-size="10.5" font-weight="700" class="mono" letter-spacing="1.2">AUTOMATED THREAT VECTORS</text>
+  <line x1="24" y1="75" x2="218" y2="75" stroke="#f43f5e" stroke-opacity="0.35" stroke-width="1" />
+
+  <!-- Threat Card 1: Prompt Injection -->
+  <g>
+    <rect x="24" y="84" width="194" height="36" rx="8" fill="url(#threatPanelGrad)" stroke="#f43f5e" stroke-opacity="0.55" stroke-width="1" />
+    <circle cx="38" cy="102" r="4" fill="#f43f5e" filter="url(#glowRed)" class="pulse-fast" />
+    <text x="50" y="100" fill="#ffe4e6" font-size="10.5" font-weight="700" class="sans">Prompt Injection</text>
+    <text x="50" y="113" fill="#fda4af" font-size="8.8" class="mono">OWASP LLM01 • Jailbreak</text>
+  </g>
+
+  <!-- Threat Card 2: APK Malware & Spyware -->
+  <g>
+    <rect x="24" y="138" width="194" height="36" rx="8" fill="url(#threatPanelGrad)" stroke="#fb7185" stroke-opacity="0.55" stroke-width="1" />
+    <circle cx="38" cy="156" r="4" fill="#fb923c" filter="url(#glowRed)" class="pulse-slow" />
+    <text x="50" y="154" fill="#ffedd5" font-size="10.5" font-weight="700" class="sans">APK Malware / Spyware</text>
+    <text x="50" y="167" fill="#fdba74" font-size="8.8" class="mono">LAMDA 2025 • Payload Drop</text>
+  </g>
+
+  <!-- Threat Card 3: Agent Hijack & MCP Abuse -->
+  <g>
+    <rect x="24" y="192" width="194" height="36" rx="8" fill="url(#threatPanelGrad)" stroke="#f43f5e" stroke-opacity="0.55" stroke-width="1" />
+    <circle cx="38" cy="210" r="4" fill="#e11d48" filter="url(#glowRed)" class="pulse-fast" />
+    <text x="50" y="208" fill="#ffe4e6" font-size="10.5" font-weight="700" class="sans">AI Agent / MCP Hijack</text>
+    <text x="50" y="221" fill="#fda4af" font-size="8.8" class="mono">MITRE ATLAS • Tool Abuse</text>
+  </g>
+
+  <!-- Threat Card 4: Zero-Day & Recon -->
+  <g>
+    <rect x="24" y="246" width="194" height="36" rx="8" fill="url(#threatPanelGrad)" stroke="#f97316" stroke-opacity="0.55" stroke-width="1" />
+    <circle cx="38" cy="264" r="4" fill="#f97316" filter="url(#glowRed)" class="pulse-slow" />
+    <text x="50" y="262" fill="#ffedd5" font-size="10.5" font-weight="700" class="sans">Zero-Day &amp; Brute Force</text>
+    <text x="50" y="275" fill="#fdba74" font-size="8.8" class="mono">CIC-IoT • Event 4625</text>
+  </g>
+
+  <!-- Subtle Threat Flow Guides -->
+  <use xlink:href="#atkPath1" href="#atkPath1" fill="none" stroke="url(#attackTrackGrad)" stroke-width="1.5" class="dash-flow" />
+  <use xlink:href="#atkPath2" href="#atkPath2" fill="none" stroke="url(#attackTrackGrad)" stroke-width="1.5" class="dash-flow" />
+  <use xlink:href="#atkPath3" href="#atkPath3" fill="none" stroke="url(#attackTrackGrad)" stroke-width="1.5" class="dash-flow" />
+  <use xlink:href="#atkPath4" href="#atkPath4" fill="none" stroke="url(#attackTrackGrad)" stroke-width="1.5" class="dash-flow" />
+
+  <!-- Animated Attack Packets Flying Into Shield & Neutralizing -->
+  <!-- Attack 1 -->
+  <g filter="url(#glowRed)">
+    <circle r="4.5" fill="#f43f5e">
+      <animateMotion dur="2.1s" repeatCount="indefinite" begin="0s">
+        <mpath xlink:href="#atkPath1" href="#atkPath1" />
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.88;1" dur="2.1s" repeatCount="indefinite" begin="0s" />
+    </circle>
+    <circle r="2.2" fill="#ffffff">
+      <animateMotion dur="2.1s" repeatCount="indefinite" begin="0s">
+        <mpath xlink:href="#atkPath1" href="#atkPath1" />
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.88;1" dur="2.1s" repeatCount="indefinite" begin="0s" />
+    </circle>
+  </g>
+
+  <!-- Attack 2 -->
+  <g filter="url(#glowRed)">
+    <circle r="4.5" fill="#fb923c">
+      <animateMotion dur="2.4s" repeatCount="indefinite" begin="0.55s">
+        <mpath xlink:href="#atkPath2" href="#atkPath2" />
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.88;1" dur="2.4s" repeatCount="indefinite" begin="0.55s" />
+    </circle>
+    <circle r="2.2" fill="#ffffff">
+      <animateMotion dur="2.4s" repeatCount="indefinite" begin="0.55s">
+        <mpath xlink:href="#atkPath2" href="#atkPath2" />
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.88;1" dur="2.4s" repeatCount="indefinite" begin="0.55s" />
+    </circle>
+  </g>
+
+  <!-- Attack 3 -->
+  <g filter="url(#glowRed)">
+    <circle r="4.5" fill="#e11d48">
+      <animateMotion dur="2.0s" repeatCount="indefinite" begin="1.1s">
+        <mpath xlink:href="#atkPath3" href="#atkPath3" />
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.88;1" dur="2.0s" repeatCount="indefinite" begin="1.1s" />
+    </circle>
+    <circle r="2.2" fill="#ffffff">
+      <animateMotion dur="2.0s" repeatCount="indefinite" begin="1.1s">
+        <mpath xlink:href="#atkPath3" href="#atkPath3" />
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.88;1" dur="2.0s" repeatCount="indefinite" begin="1.1s" />
+    </circle>
+  </g>
+
+  <!-- Attack 4 -->
+  <g filter="url(#glowRed)">
+    <circle r="4.5" fill="#f97316">
+      <animateMotion dur="2.5s" repeatCount="indefinite" begin="1.65s">
+        <mpath xlink:href="#atkPath4" href="#atkPath4" />
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.88;1" dur="2.5s" repeatCount="indefinite" begin="1.65s" />
+    </circle>
+    <circle r="2.2" fill="#ffffff">
+      <animateMotion dur="2.5s" repeatCount="indefinite" begin="1.65s">
+        <mpath xlink:href="#atkPath4" href="#atkPath4" />
+      </animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.88;1" dur="2.5s" repeatCount="indefinite" begin="1.65s" />
+    </circle>
+  </g>
+
+  <!-- Impact Deflection Ripples on the Shield Barrier (Synced with Attack Arrival) -->
+  <circle cx="369" cy="144" r="3" fill="none" stroke="#38bdf8" stroke-width="2" filter="url(#glowCyan)">
+    <animate attributeName="r" values="2;18;24" dur="2.1s" begin="1.85s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.95;0.35;0" dur="2.1s" begin="1.85s" repeatCount="indefinite" />
+  </circle>
+
+  <circle cx="365" cy="172" r="3" fill="none" stroke="#22d3ee" stroke-width="2" filter="url(#glowCyan)">
+    <animate attributeName="r" values="2;18;24" dur="2.4s" begin="2.65s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.95;0.35;0" dur="2.4s" begin="2.65s" repeatCount="indefinite" />
+  </circle>
+
+  <circle cx="365" cy="198" r="3" fill="none" stroke="#38bdf8" stroke-width="2" filter="url(#glowCyan)">
+    <animate attributeName="r" values="2;18;24" dur="2.0s" begin="2.85s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.95;0.35;0" dur="2.0s" begin="2.85s" repeatCount="indefinite" />
+  </circle>
+
+  <circle cx="369" cy="226" r="3" fill="none" stroke="#22d3ee" stroke-width="2" filter="url(#glowCyan)">
+    <animate attributeName="r" values="2;18;24" dur="2.5s" begin="3.85s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.95;0.35;0" dur="2.5s" begin="3.85s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- ==================== ZONE 2: AEGIS DEFENSE SHIELD (CENTER) ==================== -->
+  <!-- Curved Glowing Energy Forcefield Barrier -->
+  <path d="M 386 88 C 358 148, 358 224, 386 284" fill="none" stroke="url(#barrierGrad)" stroke-width="4.5" stroke-linecap="round" filter="url(#glowCyan)" />
+  <path d="M 392 98 C 368 152, 368 220, 392 274" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="4 5" />
+
+  <!-- Blocked Badge Near Barrier -->
+  <rect x="298" y="62" width="96" height="19" rx="9.5" fill="#082f49" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1" />
+  <text x="346" y="74.5" text-anchor="middle" fill="#7dd3fc" font-size="8.5" font-weight="700" class="mono">BLOCKED 100%</text>
+
+  <!-- Rotating Cyber Radar Rings Behind AEGIS Core -->
+  <g transform="translate(472, 184)">
+    <circle r="76" fill="none" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1.2" stroke-dasharray="10 8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="26s" repeatCount="indefinite" />
+    </circle>
+    <circle r="63" fill="none" stroke="#6366f1" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="18 10 4 10">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- AEGIS Shield Emblem & Core -->
+  <g transform="translate(472, 182)">
+    <!-- Outer Shield Silhouette -->
+    <path d="M 0 -58 L 48 -38 L 48 6 C 48 38, 22 56, 0 66 C -22 56, -48 38, -48 6 L -48 -38 Z" fill="#0b152a" stroke="url(#shieldCoreGrad)" stroke-width="2.6" filter="url(#glowCyan)" />
+    <!-- Inner Shield Accent -->
+    <path d="M 0 -48 L 38 -31 L 38 4 C 38 30, 17 45, 0 54 C -17 45, -38 30, -38 4 L -38 -31 Z" fill="#111d38" fill-opacity="0.9" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1" />
+
+    <!-- AEGIS Typography Inside Shield -->
+    <text x="0" y="-12" text-anchor="middle" fill="#38bdf8" font-size="8" font-weight="700" class="mono" letter-spacing="1.4">AI DEFENSE</text>
+    <text x="0" y="9" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="800" class="mono" letter-spacing="2">AEGIS</text>
+    <text x="0" y="25" text-anchor="middle" fill="#94a3b8" font-size="7.8" font-weight="600" class="mono">GATEWAY</text>
+
+    <!-- Core Status Dots -->
+    <circle cx="-12" cy="37" r="2.5" fill="#22d3ee" class="pulse-fast" />
+    <circle cx="0" cy="37" r="2.5" fill="#818cf8" class="pulse-slow" />
+    <circle cx="12" cy="37" r="2.5" fill="#34d399" class="breathe-green" />
+  </g>
+
+  <!-- Multi-Engine Label Pill Above Shield -->
+  <rect x="404" y="62" width="136" height="19" rx="9.5" fill="#1e1b4b" fill-opacity="0.85" stroke="#818cf8" stroke-opacity="0.55" stroke-width="1" />
+  <text x="472" y="74.5" text-anchor="middle" fill="#c7d2fe" font-size="8.3" font-weight="700" class="mono">ML + LoRA + GUARDRAILS</text>
+
+  <!-- Telemetry Flow Downward to SIEM Box -->
+  <use xlink:href="#siemPath" href="#siemPath" fill="none" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="3 4" />
+  <circle r="3" fill="#38bdf8" filter="url(#glowCyan)">
+    <animateMotion dur="1.5s" repeatCount="indefinite">
+      <mpath xlink:href="#siemPath" href="#siemPath" />
+    </animateMotion>
+  </circle>
+
+  <!-- SIEM Telemetry Pill -->
+  <rect x="374" y="286" width="196" height="28" rx="7" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+  <circle cx="389" cy="300" r="3.2" fill="#38bdf8" class="pulse-fast" />
+  <text x="400" y="298.5" fill="#e0f2fe" font-size="8.8" font-weight="700" class="mono">SIEM AUDIT: WAZUH + SPLUNK</text>
+  <text x="400" y="309" fill="#7dd3fc" font-size="7.6" class="mono">JSON Logs • Canaries • Tarpit</text>
+
+  <!-- ==================== VERIFIED SAFE TRAFFIC (CENTER -> RIGHT) ==================== -->
+  <use xlink:href="#safePath1" href="#safePath1" fill="none" stroke="url(#safeTrackGrad)" stroke-width="1.5" class="dash-safe" />
+  <use xlink:href="#safePath2" href="#safePath2" fill="none" stroke="url(#safeTrackGrad)" stroke-width="1.5" class="dash-safe" />
+  <use xlink:href="#safePath3" href="#safePath3" fill="none" stroke="url(#safeTrackGrad)" stroke-width="1.5" class="dash-safe" />
+
+  <rect x="574" y="114" width="104" height="18" rx="9" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-opacity="0.45" stroke-width="1" />
+  <text x="626" y="126" text-anchor="middle" fill="#6ee7b7" font-size="8" font-weight="700" class="mono">VERIFIED SAFE</text>
+
+  <!-- Smooth Calm Green Verified Pulses -->
+  <circle r="3.5" fill="#34d399" filter="url(#glowGreen)">
+    <animateMotion dur="2.6s" repeatCount="indefinite" begin="0s">
+      <mpath xlink:href="#safePath1" href="#safePath1" />
+    </animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.6s" repeatCount="indefinite" begin="0s" />
+  </circle>
+  <circle r="3.5" fill="#22d3ee" filter="url(#glowGreen)">
+    <animateMotion dur="2.3s" repeatCount="indefinite" begin="0.8s">
+      <mpath xlink:href="#safePath2" href="#safePath2" />
+    </animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.3s" repeatCount="indefinite" begin="0.8s" />
+  </circle>
+  <circle r="3.5" fill="#10b981" filter="url(#glowGreen)">
+    <animateMotion dur="2.8s" repeatCount="indefinite" begin="1.5s">
+      <mpath xlink:href="#safePath3" href="#safePath3" />
+    </animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.8s" repeatCount="indefinite" begin="1.5s" />
+  </circle>
+
+  <!-- ==================== ZONE 3: PROTECTED PRODUCTION SYSTEM (RIGHT) ==================== -->
+  <text x="696" y="68" fill="#34d399" font-size="10.5" font-weight="700" class="mono" letter-spacing="1.2">PROTECTED PRODUCTION</text>
+  <line x1="696" y1="75" x2="914" y2="75" stroke="#10b981" stroke-opacity="0.4" stroke-width="1" />
+
+  <!-- Peaceful Production Cluster Container -->
+  <rect x="696" y="84" width="218" height="198" rx="12" fill="url(#safePanelGrad)" stroke="#10b981" stroke-opacity="0.55" stroke-width="1.3" />
+
+  <!-- Calm Header Inside Production Card -->
+  <circle cx="713" cy="103" r="4.2" fill="#10b981" filter="url(#glowGreen)" class="breathe-green" />
+  <text x="725" y="106.5" fill="#ecfdf5" font-size="11" font-weight="700" class="sans">Enterprise AI &amp; Cloud</text>
+
+  <!-- Server Blade 1 -->
+  <rect x="710" y="120" width="190" height="28" rx="6" fill="#062c24" stroke="#10b981" stroke-opacity="0.35" stroke-width="1" />
+  <circle cx="723" cy="134" r="3" fill="#34d399" class="breathe-green" />
+  <text x="733" y="137.5" fill="#d1fae5" font-size="9.5" font-weight="600" class="mono">LLM Agents &amp; APIs</text>
+  <text x="888" y="137.5" text-anchor="end" fill="#34d399" font-size="8.5" font-weight="700" class="mono">SAFE</text>
+
+  <!-- Server Blade 2 -->
+  <rect x="710" y="156" width="190" height="28" rx="6" fill="#062c24" stroke="#10b981" stroke-opacity="0.35" stroke-width="1" />
+  <circle cx="723" cy="170" r="3" fill="#34d399" class="breathe-green" />
+  <text x="733" y="173.5" fill="#d1fae5" font-size="9.5" font-weight="600" class="mono">Core Cloud &amp; DB</text>
+  <text x="888" y="173.5" text-anchor="end" fill="#34d399" font-size="8.5" font-weight="700" class="mono">SAFE</text>
+
+  <!-- Server Blade 3 -->
+  <rect x="710" y="192" width="190" height="28" rx="6" fill="#062c24" stroke="#10b981" stroke-opacity="0.35" stroke-width="1" />
+  <circle cx="723" cy="206" r="3" fill="#34d399" class="breathe-green" />
+  <text x="733" y="209.5" fill="#d1fae5" font-size="9.5" font-weight="600" class="mono">Endpoints &amp; Users</text>
+  <text x="888" y="209.5" text-anchor="end" fill="#34d399" font-size="8.5" font-weight="700" class="mono">SAFE</text>
+
+  <!-- Peaceful Live Health Waveform -->
+  <rect x="710" y="229" width="190" height="39" rx="6" fill="#041c18" stroke="#059669" stroke-opacity="0.4" stroke-width="1" />
+  <text x="720" y="242" fill="#6ee7b7" font-size="8" font-weight="600" class="mono">PEACEFUL OPS • ZERO BREACH</text>
+  <path d="M 718 256 L 750 256 L 758 249 L 765 262 L 773 252 L 780 256 L 822 256 L 830 249 L 837 262 L 845 252 L 852 256 L 892 256" fill="none" stroke="#10b981" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" filter="url(#glowGreen)" class="heartbeat-wave" />
+
+  <!-- ==================== BOTTOM OBJECTIVE / MISSION BAR ==================== -->
+  <rect x="20" y="326" width="900" height="28" rx="8" fill="#0b1325" stroke="#1e293b" stroke-width="1" />
+  <rect x="26" y="331" width="76" height="18" rx="5" fill="#0e7490" fill-opacity="0.4" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="0.9" />
+  <text x="64" y="343" text-anchor="middle" fill="#67e8f9" font-size="8.5" font-weight="700" class="mono">OBJECTIVE</text>
+  <text x="114" y="343.5" fill="#cbd5e1" font-size="10.2" class="sans">Intercept autonomous AI &amp; cyber attacks at runtime — keeping production systems peacefully online &amp; SIEM-audited.</text>
+</svg>
