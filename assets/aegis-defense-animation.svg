@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 940 370" width="100%" role="img" aria-labelledby="aegisTitle aegisDesc">
   <title id="aegisTitle">AEGIS Active AI Cyber Defense — Live Protection Architecture</title>
-  <desc id="aegisDesc">Objective: Defense-in-Depth architecture — automated AI and cyber attacks (Prompt Injection, APK Malware, Agent Hijack, Zero-Day Brute Force) are scored, slowed, and actively mitigated at the AEGIS FastAPI gateway, logged to Wazuh and Splunk SIEM, reducing blast radius while keeping production resilient.</desc>
+  <desc id="aegisDesc">Objective: Defense-in-Depth architecture — automated AI and cyber attacks (Chatbot Prompt Injection, MCP Server &amp; Agent Hijack, Brute Force &amp; Nmap Recon, Ransomware &amp; Lateral Move) are scored, slowed, and actively mitigated at the AEGIS Foundation-Sec-8B FastAPI gateway, logged to Wazuh and Splunk SIEM, reducing blast radius while keeping production resilient.</desc>
 
   <defs>
     <!-- Background & Panel Gradients -->
@@ -98,10 +98,10 @@
     </pattern>
 
     <!-- Attack Paths (Left Threat Cards -> AEGIS Forcefield) -->
-    <path id="atkPath1" d="M 218 102 C 288 102, 318 128, 369 144" />
-    <path id="atkPath2" d="M 218 156 C 290 156, 322 164, 365 172" />
-    <path id="atkPath3" d="M 218 210 C 290 210, 322 202, 365 198" />
-    <path id="atkPath4" d="M 218 264 C 288 264, 318 238, 369 226" />
+    <path id="atkPath1" d="M 232 102 C 294 102, 322 128, 369 144" />
+    <path id="atkPath2" d="M 232 156 C 296 156, 325 164, 365 172" />
+    <path id="atkPath3" d="M 232 210 C 296 210, 325 202, 365 198" />
+    <path id="atkPath4" d="M 232 264 C 294 264, 322 238, 369 226" />
 
     <!-- Clean Verified Traffic Paths (AEGIS -> Peaceful Production System) -->
     <path id="safePath1" d="M 548 168 C 608 168, 636 146, 696 146" />
@@ -174,39 +174,39 @@
   <text x="811" y="25.5" fill="#bae6fd" font-size="9.5" font-weight="600" class="mono">SIEM: WAZUH LIVE</text>
 
   <!-- ==================== ZONE 1: AUTOMATED AI & CYBER ATTACKS (LEFT) ==================== -->
-  <text x="24" y="68" fill="#fb7185" font-size="10.5" font-weight="700" class="mono" letter-spacing="1.2">AUTOMATED THREAT VECTORS</text>
-  <line x1="24" y1="75" x2="218" y2="75" stroke="#f43f5e" stroke-opacity="0.35" stroke-width="1" />
+  <text x="22" y="68" fill="#fb7185" font-size="10.5" font-weight="700" class="mono" letter-spacing="1.2">AUTOMATED THREAT VECTORS</text>
+  <line x1="22" y1="75" x2="232" y2="75" stroke="#f43f5e" stroke-opacity="0.35" stroke-width="1" />
 
-  <!-- Threat Card 1: Prompt Injection -->
+  <!-- Threat Card 1: Chatbot Prompt Injection -->
   <g>
-    <rect x="24" y="84" width="194" height="36" rx="8" fill="url(#threatPanelGrad)" stroke="#f43f5e" stroke-opacity="0.55" stroke-width="1" />
-    <circle cx="38" cy="102" r="4" fill="#f43f5e" filter="url(#glowRed)" class="pulse-fast" />
-    <text x="50" y="100" fill="#ffe4e6" font-size="10.5" font-weight="700" class="sans">Prompt Injection</text>
-    <text x="50" y="113" fill="#fda4af" font-size="8.8" class="mono">OWASP LLM01 • Jailbreak</text>
+    <rect x="22" y="84" width="210" height="36" rx="8" fill="url(#threatPanelGrad)" stroke="#f43f5e" stroke-opacity="0.55" stroke-width="1" />
+    <circle cx="35" cy="102" r="4" fill="#f43f5e" filter="url(#glowRed)" class="pulse-fast" />
+    <text x="46" y="100" fill="#ffe4e6" font-size="10.2" font-weight="700" class="sans">Chatbot Prompt Injection</text>
+    <text x="46" y="113" fill="#fda4af" font-size="8.2" class="mono">OWASP LLM01 • System Override</text>
   </g>
 
-  <!-- Threat Card 2: APK Malware & Spyware -->
+  <!-- Threat Card 2: MCP Server & Agent Hijack -->
   <g>
-    <rect x="24" y="138" width="194" height="36" rx="8" fill="url(#threatPanelGrad)" stroke="#fb7185" stroke-opacity="0.55" stroke-width="1" />
-    <circle cx="38" cy="156" r="4" fill="#fb923c" filter="url(#glowRed)" class="pulse-slow" />
-    <text x="50" y="154" fill="#ffedd5" font-size="10.5" font-weight="700" class="sans">APK Malware / Spyware</text>
-    <text x="50" y="167" fill="#fdba74" font-size="8.8" class="mono">LAMDA 2025 • Payload Drop</text>
+    <rect x="22" y="138" width="210" height="36" rx="8" fill="url(#threatPanelGrad)" stroke="#fb7185" stroke-opacity="0.55" stroke-width="1" />
+    <circle cx="35" cy="156" r="4" fill="#fb923c" filter="url(#glowRed)" class="pulse-slow" />
+    <text x="46" y="154" fill="#ffedd5" font-size="10.2" font-weight="700" class="sans">MCP Server &amp; Agent Hijack</text>
+    <text x="46" y="167" fill="#fdba74" font-size="8.2" class="mono">MITRE ATLAS • Tool &amp; API Abuse</text>
   </g>
 
-  <!-- Threat Card 3: Agent Hijack & MCP Abuse -->
+  <!-- Threat Card 3: Brute Force & Nmap Recon -->
   <g>
-    <rect x="24" y="192" width="194" height="36" rx="8" fill="url(#threatPanelGrad)" stroke="#f43f5e" stroke-opacity="0.55" stroke-width="1" />
-    <circle cx="38" cy="210" r="4" fill="#e11d48" filter="url(#glowRed)" class="pulse-fast" />
-    <text x="50" y="208" fill="#ffe4e6" font-size="10.5" font-weight="700" class="sans">AI Agent / MCP Hijack</text>
-    <text x="50" y="221" fill="#fda4af" font-size="8.8" class="mono">MITRE ATLAS • Tool Abuse</text>
+    <rect x="22" y="192" width="210" height="36" rx="8" fill="url(#threatPanelGrad)" stroke="#f43f5e" stroke-opacity="0.55" stroke-width="1" />
+    <circle cx="35" cy="210" r="4" fill="#e11d48" filter="url(#glowRed)" class="pulse-fast" />
+    <text x="46" y="208" fill="#ffe4e6" font-size="10.2" font-weight="700" class="sans">Brute Force &amp; Nmap Recon</text>
+    <text x="46" y="221" fill="#fda4af" font-size="8.2" class="mono">Event 4625 • Port Scan Detection</text>
   </g>
 
-  <!-- Threat Card 4: Zero-Day & Recon -->
+  <!-- Threat Card 4: Ransomware & Lateral Move -->
   <g>
-    <rect x="24" y="246" width="194" height="36" rx="8" fill="url(#threatPanelGrad)" stroke="#f97316" stroke-opacity="0.55" stroke-width="1" />
-    <circle cx="38" cy="264" r="4" fill="#f97316" filter="url(#glowRed)" class="pulse-slow" />
-    <text x="50" y="262" fill="#ffedd5" font-size="10.5" font-weight="700" class="sans">Zero-Day &amp; Brute Force</text>
-    <text x="50" y="275" fill="#fdba74" font-size="8.8" class="mono">CIC-IoT • Event 4625</text>
+    <rect x="22" y="246" width="210" height="36" rx="8" fill="url(#threatPanelGrad)" stroke="#f97316" stroke-opacity="0.55" stroke-width="1" />
+    <circle cx="35" cy="264" r="4" fill="#f97316" filter="url(#glowRed)" class="pulse-slow" />
+    <text x="46" y="262" fill="#ffedd5" font-size="10.2" font-weight="700" class="sans">Ransomware &amp; Lateral Move</text>
+    <text x="46" y="275" fill="#fdba74" font-size="8.2" class="mono">Wazuh SIEM • Payload Execution</text>
   </g>
 
   <!-- Subtle Threat Flow Guides -->
@@ -340,7 +340,7 @@
 
   <!-- Multi-Engine Label Pill Above Shield -->
   <rect x="404" y="62" width="136" height="19" rx="9.5" fill="#1e1b4b" fill-opacity="0.85" stroke="#818cf8" stroke-opacity="0.55" stroke-width="1" />
-  <text x="472" y="74.5" text-anchor="middle" fill="#c7d2fe" font-size="8.3" font-weight="700" class="mono">ML + LoRA + GUARDRAILS</text>
+  <text x="472" y="74.5" text-anchor="middle" fill="#c7d2fe" font-size="8.3" font-weight="700" class="mono">LLM GUARDRAILS + SIEM</text>
 
   <!-- Telemetry Flow Downward to SIEM Box -->
   <use xlink:href="#siemPath" href="#siemPath" fill="none" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="3 4" />

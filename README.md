@@ -25,7 +25,7 @@ Active Project : AEGIS — Multi-Layer AI Cyber Defense Gateway & Red-Team Suite
 ### 🛡️ AEGIS Live Defense Mission & Featured Engineering Work
 
 <p align="center">
-  <a href="#aegis-mission-breakdown" title="AEGIS Objective (Defense-in-Depth): Score, slow, and actively mitigate automated AI &amp; cyber attacks (Prompt Injection, APK Malware, Agent/MCP Hijack, Zero-Day Brute Force) at the FastAPI Defense Gateway, stream structured telemetry to Wazuh &amp; Splunk SIEM, and cut blast radius while keeping production resilient.">
+  <a href="#aegis-mission-breakdown" title="AEGIS Objective (Defense-in-Depth): Score, slow, and actively mitigate automated AI &amp; cyber attacks (Chatbot Prompt Injection, MCP Server &amp; Agent Hijack, Brute Force &amp; Nmap Recon, Ransomware &amp; Lateral Move) at the Foundation-Sec-8B Defense Gateway, stream structured alerts to Wazuh &amp; Splunk SIEM, and cut blast radius while keeping production resilient.">
     <img src="./assets/aegis-defense-animation.svg" alt="AEGIS Defense-in-Depth Simulation — Scoring, Mitigating &amp; Auditing Automated AI and Cyber Attacks" title="AEGIS Objective (Defense-in-Depth): Detect, slow, and mitigate machine-speed AI &amp; cyber attacks at runtime, stream alerts to Wazuh/Splunk SIEM, and reduce blast radius." width="100%" />
   </a>
 </p>
@@ -37,15 +37,15 @@ Active Project : AEGIS — Multi-Layer AI Cyber Defense Gateway & Red-Team Suite
     <tr>
       <td width="33%" valign="top">
         <b>1️⃣ Machine-Speed Threats (Left)</b><br /><br />
-        Modern AI &amp; cloud systems face automated attacks: <b>OWASP LLM01 Prompt Injections</b>, <b>APK Malware / Spyware</b>, <b>MCP / Agent Hijacking</b>, and <b>Zero-Day / Brute-Force</b> waves that outpace manual L1 triage.
+        Modern AI &amp; enterprise systems face automated attacks: <b>Chatbot Prompt Injection (OWASP LLM01)</b>, <b>MCP Server &amp; Agent Hijack (MITRE ATLAS)</b>, <b>Brute Force &amp; Nmap Recon (Event 4625)</b>, and <b>Ransomware &amp; Lateral Movement</b>.
       </td>
       <td width="34%" valign="top">
         <b>2️⃣ AEGIS Active Mitigation (Center)</b><br /><br />
-        Built on an <b>Assume-Breach / Defense-in-Depth</b> model: no single layer blocks 100% of attacks. My <b>FastAPI Defense Gateway</b> chains 5 ML/LLM engines (<b>XGBoost</b>, <b>LightGBM</b>, <b>Keras Autoencoder</b>, <b>Qwen2.5-7B LoRA</b>) with hard allowlists, canary tokens &amp; async tarpit — slowing attackers and streaming structured JSON logs straight to <b>Wazuh &amp; Splunk SIEM</b>.
+        Built on an <b>Assume-Breach / Defense-in-Depth</b> model: no single layer blocks 100% of attacks. My <b>Foundation-Sec-8B Defense Gateway</b> enforces <b>LLM Guardrails</b>, hard allowlists, <b>Canary Tokens</b> &amp; async tarpit — mitigating prompt/MCP hijacks and streaming structured JSON alerts straight to <b>Wazuh &amp; Splunk SIEM</b>.
       </td>
       <td width="33%" valign="top">
         <b>3️⃣ Resilient Production Ops (Right)</b><br /><br />
-        Risk-scored &amp; filtered traffic reaches <b>Enterprise AI Agents, APIs, and Cloud DBs</b> under continuous monitoring — minimizing blast radius and validating controls with <b>Promptfoo / Garak</b> red-teaming.
+        Risk-scored &amp; filtered traffic reaches <b>Enterprise AI Agents, APIs, and Cloud DBs</b> under continuous monitoring — minimizing blast radius and validating controls with <b>Promptfoo</b> red-teaming.
       </td>
     </tr>
   </table>
@@ -55,7 +55,7 @@ Active Project : AEGIS — Multi-Layer AI Cyber Defense Gateway & Red-Team Suite
 
 | Project | Domain | Key Architecture & Capabilities |
 | :--- | :--- | :--- |
-| **🛡️ AEGIS — AI Cyber Defense System** | **Flagship • AI Security & Active Defense** | Multi-engine runtime defense combining an **XGBoost** APK malware classifier (LAMDA 2025), **CIC-IoT** spyware/zero-day **Keras Autoencoder**, **Qwen2.5-7B LoRA** adapters for phishing & **CWE-89/CWE-200** code auditing, **FastAPI Defense Gateway** (canary tokens + tarpit), and automated **Promptfoo** before-vs-after red-teaming. |
+| **🛡️ AEGIS — AI Cyber Defense System** | **Flagship • AI Security & Active Defense** | Runtime **Foundation-Sec-8B Defense Gateway** engineered for **Chatbot Prompt Injection (OWASP LLM01)** and **MCP Server & Agent Hijack (MITRE ATLAS)** defense, live **Wazuh / Splunk SIEM** alerting (**Brute Force, Nmap Recon, Ransomware & Lateral Move**), **Canary Tokens**, async tarpit, and automated **Promptfoo** red-teaming. |
 | **🔍 Home SOC & SIEM Detection Lab** | **SOC & Threat Hunting** | Live multi-VM detection lab running **Wazuh v4.14.1**, **Debian Agent**, **Kali Linux**, and **Splunk Enterprise** (88K+ Windows logs) for **Nmap/Wireshark** recon detection, **EventCode 4625** SPL/KQL threat hunting, custom rules, and structured incident response reports. |
 | **⚡ Production Full-Stack & AI Systems** | **AI Agents & Cloud SaaS** | Shipped **EduDesk** cloud CRM with an integrated **WhatsApp AI Agent** (**Next.js, Supabase, Prisma, Groq**), alongside **MERN** platforms and **n8n** business automation workflows. |
 
